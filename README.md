@@ -1,6 +1,22 @@
 # Kika Kalolo
 Exploring a new platform where developers make coding look easy
 
+## UnAuthorized Party
+
+So........apparently, I purhcased something online via a company I forgot I had an account with a few years ago. I was sent an email from this company on December 19th to advise me of an "unauthorized party" accessing my purchase history. UHHHHH....?? What person in their right mind would want to know that I purchased a chocolate from there (because that's not what I purchased! but still... it makes you question their true intent). Maybe it's a build-up, so I took no chances and updated my details, and with extra security by adding 2FA. 
+
+This got me thinking....isn't it strange that the "unauthorized party" only viewed the purchase history but didn't go further. 
+***"They"*** were already IN.
+***"They"*** could've went further. Yet, they didn't, why? 
+
+Let me explain. For every successful outcome, you first need to learn the basics and the more practice you get in, the more knowledge you gain until you cross paths with an obstacle. 
+
+Here's an analogy: You want to be the next Lenny Kravitz but better, so you learn to play the guitar by practicing every day, if not every second day. Of course, this comes without saying that mistakes will happen but you learn from it and gain new skills, it's part of the journey. You're feeling on top of the world, until you hit a snag and you can't seem to move forward with a chord that is more complex than it should be. You've attempted several ways from left, right and center but it doesn't seem to cut it. What do you do? Go back to the books to understand the method, then return and keep trying until it works.
+
+My point? This is the work of what is called script kiddies.
+
+
+
 ## SCAM ALERT! 
 
 On Monday 14th September 2026 - I received an ***unwanted*** text message to my Inbox. A fraction of society would delete it. Others would ignore it but a vast majority of the population would respond. 
