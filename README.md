@@ -8,7 +8,7 @@ First of all. UHHHHH....?? What person in their right mind would want to know th
 
 This got me thinking....isn't it strange that the "unauthorized party" only viewed the purchase history but didn't go further. 
 ***"They"*** were already IN.
-***"They"*** could've went further. Yet, they didn't, why? 
+***"They"*** could've went further. Yet, ***they*** didn't, why? 
 
 Let me explain. For every successful outcome, you first need to learn the basics and the more practice you get in, the more knowledge you gain until you cross paths with an obstacle. 
 
