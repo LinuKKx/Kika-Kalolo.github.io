@@ -6,7 +6,7 @@ Exploring a new platform where developers make coding look easy
 So........apparently, I purchased something online via a company I forgot I had an account with a few years ago. I was sent an email from this company on December 19th to advise me of an "unauthorized party" accessing my purchase history. 
 
 First of all. 
-UHHHHH....?? What person in their right mind would want to know that I purchased a chocolate from there (because that's not what I purchased! but still... it makes you question their true intent). Maybe it's a build-up, so I took no chances and updated my details by adding 2FA (which I no longer commend as a viable option for authenticating security, particularly with AI's success rate increasing exponentially in finding loops in company systems).
+UHHHHH....?? What person in their right mind would want to know that I purchased a chocolate from there (because that's not what I purchased! but still... it makes you question their true intent). Maybe it's a build-up, so I took no chances and updated my details by adding 2FA (which I no longer commend as a viable option for authenticating security, particularly with AI's success rate increasing exponentially in finding loops within company systems).
 
 This got me thinking....isn't it strange that the "unauthorized party" only viewed the purchase history but didn't go further. 
 ***"They"*** were already IN.
